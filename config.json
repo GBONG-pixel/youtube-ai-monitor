@@ -1,0 +1,18 @@
+{
+  "channels": [
+    {
+      "name": "Alejavi Rivera",
+      "url": "https://www.youtube.com/@alejavirivera",
+      "channel_id": "alejavirivera"
+    }
+  ],
+  "categories": [
+    "herramientas-ia-gratuitas",
+    "productividad-y-agentes",
+    "generacion-multimedia",
+    "desarrollo-de-aplicaciones",
+    "actualidad-tecnologica"
+  ],
+  "max_chars_per_doc": 500000,
+  "archive_after_months": 6
+}
